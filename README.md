@@ -99,11 +99,14 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Sketchfab Agentic Access](https://apis.io/agentic-access/sketchfab/sketchfab-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (4)
 
 The data models the API reads and writes.
 
+- [DownloadEnvelope](https://apis.io/schemas/sketchfab/sketchfab-download-envelope/)
 - [Sketchfab Model](https://apis.io/schemas/sketchfab/sketchfab-model/)
+- [OEmbedResponse](https://apis.io/schemas/sketchfab/sketchfab-oembed-response/)
+- [TokenResponse](https://apis.io/schemas/sketchfab/sketchfab-token-response/)
 
 #### JSON-LD (1)
 
@@ -132,11 +135,33 @@ Postman and Open Collection request collections.
 - [Sketchfab Download OAuth API](https://apis.io/collections/sketchfab/postman-sketchfab-oauth-api/)
 - [Sketchfab Download oEmbed API](https://apis.io/collections/sketchfab/postman-sketchfab-oembed-api/)
 
-#### Governance rules (1)
+#### Overlays (16)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Sketchfab Bookmarks Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-bookmarks-api-phrasing-overlay/)
+- [Sketchfab Categories Api Certification Overlay](https://apis.io/overlays/sketchfab/sketchfab-categories-api-certification-overlay/)
+- [Sketchfab Categories Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-categories-api-phrasing-overlay/)
+- [Sketchfab Collections Api Certification Overlay](https://apis.io/overlays/sketchfab/sketchfab-collections-api-certification-overlay/)
+- [Sketchfab Collections Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-collections-api-phrasing-overlay/)
+- [Sketchfab Comments Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-comments-api-phrasing-overlay/)
+- [Sketchfab Download Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-download-api-phrasing-overlay/)
+- [Sketchfab Likes Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-likes-api-phrasing-overlay/)
+- [Sketchfab Models Api Certification Overlay](https://apis.io/overlays/sketchfab/sketchfab-models-api-certification-overlay/)
+- [Sketchfab Models Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-models-api-phrasing-overlay/)
+- [Sketchfab O Embed Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-o-embed-api-phrasing-overlay/)
+- [Sketchfab Oauth Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-oauth-api-phrasing-overlay/)
+- [Sketchfab Orgs Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-orgs-api-phrasing-overlay/)
+- [Sketchfab Search Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-search-api-phrasing-overlay/)
+- [Sketchfab Tags Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-tags-api-phrasing-overlay/)
+- [Sketchfab Users Api Phrasing Overlay](https://apis.io/overlays/sketchfab/sketchfab-users-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Sketchfab — jsonschema rules](https://apis.io/rules/sketchfab/sketchfab-jsonschema-spectral-rules/)
+- [Sketchfab API Rules](https://apis.io/rules/sketchfab/sketchfab-rules/)
 
 #### Security (2)
 
@@ -151,11 +176,12 @@ The permissions the API asks for.
 
 - [Sketchfab Scopes](https://apis.io/scopes/sketchfab/sketchfab-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Sketchfab Plans Pricing](https://apis.io/plans/sketchfab/sketchfab-plans-pricing/)
+- [Sketchfab Price Estimates](https://apis.io/plans/sketchfab/sketchfab-price-estimates/)
 
 #### Rate limits (1)
 
@@ -185,18 +211,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.3** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 63.8 |
+| Contract quality | 71.5 |
 | Contract governance | 9.8 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 65.5 |
-| Access clarity | 53.9 |
+| Access clarity | 83.0 |
 
-**Agent readiness 26.6** — agent-aware
+**Agent readiness 32.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -206,8 +232,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -221,8 +247,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sketchfab/](https://apis.io/providers/sketchfab/).
 
